@@ -6,7 +6,6 @@ This project evaluates healthcare infrastructure and doctor availability across 
 ---
 ## 🛠 Tools Used
 - MS Excel (Data Preprocessing & Validation)
-- Tableau (Dashboard & Visualization)
 ---
 ## 🔎 Work Performed
 - Performed data preprocessing and validation on public healthcare datasets
